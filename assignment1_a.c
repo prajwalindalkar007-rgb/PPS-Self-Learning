@@ -1,9 +1,12 @@
-include <stdio.h>
+#include <stdio.h>
 
 int main() {
-    int age;                          /* added missing semicolon */
-    printf("Enter your age: ");
-    scanf("%d", &age);                /* added & (address of age) */
-    printf("Your age is %d\n", age);
+    int marks = 35;
+    printf("Checking student result...\n");
+    if (marks >= 40) {
+        printf("Student has passed!\n");
+    } else {
+        printf("Student has failed.\n");
+    }
     return 0;
 }
