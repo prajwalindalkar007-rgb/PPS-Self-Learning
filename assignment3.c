@@ -11,6 +11,7 @@ int main() {
         printf("Error opening file for writing!\n");
         return 1;
     }
+
     printf("--- Enter Details for %d Students ---\n", n);
     for (int i = 0; i < n; i++) {
         printf("\nStudent %d:\n", i + 1);
@@ -20,8 +21,7 @@ int main() {
         scanf("%49s", name);
         printf("Enter Marks: ");
         scanf("%f", &marks);
-        fprintf(file, "Roll: %d | Name: %s | Marks: %.2f\n",
-                rollNo, name, marks);
+        fprintf(file, "Roll: %d | Name: %s | Marks: %.2f\n", rollNo, name, marks);
     }
     fclose(file);
     printf("\nAll 3 records successfully written to 'class_records.txt'!\n\n");
@@ -31,6 +31,7 @@ int main() {
         printf("Error opening file for reading!\n");
         return 1;
     }
+
     printf("--- Reading Records from class_records.txt ---\n");
     char buffer[150];
     while (fgets(buffer, sizeof(buffer), file) != NULL) {
