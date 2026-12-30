@@ -1,12 +1,12 @@
-include <stdio.h>
+#include <stdio.h>
 
 int main() {
-    int marks = 35;
-    printf("Checking student result...\n");
-    if (marks >= 40) {                /* was: marks = 40 */
-        printf("Student has passed!\n");
-    } else {
-        printf("Student has failed.\n");
+    int count = 5;
+    printf("Starting countdown:\n");
+    while (count > 0) {
+        printf("Count: %d\n", count);
+        count--;
     }
+    printf("Done!\n");
     return 0;
 }
