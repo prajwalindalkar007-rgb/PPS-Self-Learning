@@ -5,9 +5,13 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 🧑‍🎓 Student Details
 
 • Student Name: Prajwal Prakash Indalkar 
+
 • Roll Number : 42
+
 • Course Name: Programming Through Problem Solving (PPS)
+
 • Branch / Department: CSE ( Data Science )
+
 • Academic Year: 2026-2027
 
 📁 Repository Structure
